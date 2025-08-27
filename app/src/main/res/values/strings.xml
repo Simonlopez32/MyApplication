@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="mi_nombre">Simón López</string>
+    <string name="texto_home">Inicia una nueva aventura con My Application y descubre una nueva forma de ver el mundo</string>
+    <string name="comienza">Comienza</string>
+    <string name="registrate">Regístrate</string>
+    <string name="texto_login">La aventura está por iniciar, por favor iniciar sesión</string>
+    <string name="ingresar">Ingresar</string>
+    <string name="recuperar">Recupera Tu Contraseña</string>
+    <string name="ingresa_g">Ingresa con Google</string>
+    <string name="cuenta">No tienes cuenta?</string>
+    <string name="imagen">imagen</string>
+</resources>
