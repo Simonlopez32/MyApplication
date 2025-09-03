@@ -9,7 +9,7 @@
     tools:context=".LoginActivity">
 
     <ImageView
-        android:id="@+id/imageView2"
+        android:id="@+id/logoLogin"
         android:layout_width="125dp"
         android:layout_height="125dp"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -21,7 +21,7 @@
         app:srcCompat="@drawable/logo_pequeno" />
 
     <TextView
-        android:id="@+id/textView2"
+        android:id="@+id/tituloLogin"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/app_name"
@@ -37,7 +37,7 @@
         app:layout_constraintVertical_bias="0.078" />
 
     <TextView
-        android:id="@+id/textView3"
+        android:id="@+id/textoLogin"
         android:layout_width="300dp"
         android:layout_height="wrap_content"
         android:gravity="center"
@@ -54,7 +54,7 @@
         app:layout_constraintVertical_bias="0.229" />
 
     <ImageView
-        android:id="@+id/imageView3"
+        android:id="@+id/logoUsuarioContraseña"
         android:layout_width="67dp"
         android:layout_height="121dp"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -66,35 +66,7 @@
         app:srcCompat="@drawable/iconos" />
 
     <EditText
-        android:id="@+id/editTextText2"
-        android:layout_width="280dp"
-        android:layout_height="50dp"
-        android:background="@drawable/rounded_tv2"
-        android:ems="10"
-        android:inputType="text"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.801"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.377" />
-
-    <EditText
-        android:id="@+id/editTextText3"
-        android:layout_width="280dp"
-        android:layout_height="50dp"
-        android:background="@drawable/rounded_tv2"
-        android:ems="10"
-        android:inputType="text"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.801"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.481" />
-
-    <EditText
-        android:id="@+id/editTextText"
+        android:id="@+id/botonIngresar"
         android:layout_width="260dp"
         android:layout_height="50dp"
         android:layout_marginTop="152dp"
@@ -113,7 +85,7 @@
         app:layout_constraintVertical_bias="0.506" />
 
     <TextView
-        android:id="@+id/textView"
+        android:id="@+id/recuperarContraseña"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/recuperar"
@@ -128,7 +100,7 @@
         app:layout_constraintVertical_bias="0.691" />
 
     <EditText
-        android:id="@+id/editTextText4"
+        android:id="@+id/ingresarGoogle"
         android:layout_width="350dp"
         android:layout_height="50dp"
         android:background="@drawable/rounded_tv2"
@@ -146,7 +118,7 @@
         app:layout_constraintVertical_bias="0.842" />
 
     <ImageView
-        android:id="@+id/imageView4"
+        android:id="@+id/logoGoogleLogin"
         android:layout_width="45dp"
         android:layout_height="50dp"
         android:contentDescription="@string/imagen"
@@ -159,7 +131,7 @@
         app:srcCompat="@drawable/google" />
 
     <TextView
-        android:id="@+id/textView4"
+        android:id="@+id/tientesCuentaLogin"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:fontFamily="serif"
@@ -174,7 +146,7 @@
         app:layout_constraintVertical_bias="0.943" />
 
     <TextView
-        android:id="@+id/textView5"
+        android:id="@+id/registrarseLogin"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/registrate"
@@ -186,5 +158,33 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.944" />
+
+    <EditText
+        android:id="@+id/usuarioLogin"
+        android:layout_width="280dp"
+        android:layout_height="50dp"
+        android:ems="10"
+        android:inputType="text"
+        android:background="@drawable/rounded_tv2"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.763"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.377" />
+
+    <EditText
+        android:id="@+id/contraeñaLogin"
+        android:layout_width="280dp"
+        android:layout_height="50dp"
+        android:background="@drawable/rounded_tv2"
+        android:ems="10"
+        android:inputType="text"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.763"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.468" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

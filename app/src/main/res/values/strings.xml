@@ -10,4 +10,20 @@
     <string name="ingresa_g">Ingresa con Google</string>
     <string name="cuenta">No tienes cuenta?</string>
     <string name="imagen">imagen</string>
+    <string name="textoRegistro">Registrate para comenzar una nueva aventura</string>
+    <string name="usuario">Usuario:</string>
+    <string name="mail">Correo:</string>
+    <string name="contraseña">Contraseña:</string>
+    <string name="confirmarContraseña">Confirmar Contraseña:</string>
+    <string name="yaTienesCuenta">Ya tienes una cuenta?</string>
+    <string name="Acceder">Acceder</string>
+    <string name="recuperarcontraseña">Recupera tu contraseña</string>
+    <string name="nuevacontraseña">Nueva contraña:</string>
+    <string name="restablecer">Restablecer</string>
+    <string name="nombre">Simón López</string>
+    <string name="edad">Edad: 21</string>
+    <string name="descripcionPerfil">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin sollicitudin ipsum ac magna vulputate suscipit. Vestibulum ut purus finibus, tempus velit eget, faucibus enim. Sed in efficitur tortor, at iaculis purus. Cras viverra eros eu ipsum vulputate, vel vestibulum elit euismod. Aenean fringilla turpis a ultrices molestie. Aliquam mattis, nibh eget tincidunt ornare, massa nibh fringilla est, at venenatis lacus purus pulvinar mauris. Nulla non pharetra ex, at varius turpis. </string>
+    <string name="descripción">Descripción:</string>
+    <string name="cerrarsesion">Cerrar sesión</string>
+
 </resources>
